@@ -1,0 +1,20 @@
+{
+  "name": "full-rss-feed",
+  "version": "1.0.0",
+  "private": true,
+  "description": "把新聞網站轉成全文 RSS 的 Cloudflare Worker（多站、免費方案即可）",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "test": "node --test \"test/*.test.js\"",
+    "check": "node scripts/check-site.mjs",
+    "verify": "node scripts/verify-deploy.mjs",
+    "whoami": "wrangler whoami"
+  },
+  "devDependencies": {
+    "wrangler": "^4.160.0"
+  }
+}

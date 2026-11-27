@@ -1,0 +1,14 @@
+{
+  "$schema": "./node_modules/wrangler/config-schema.json",
+  // Worker 名稱 = 網址的一部分：https://<name>.<你的 workers.dev 子網域>.workers.dev
+  // 若要更新「已經在用的 Worker」，把這裡改成那個 Worker 的名稱，訂閱網址就不會變。
+  "name": "full-rss-feed",
+  "main": "src/index.js",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": true,
+  "observability": { "enabled": true },
+  "vars": {
+    // 根路徑 "/" 要輸出哪個站（填站名）；留空則 "/" 列出所有 feed
+    "DEFAULT_SITE": ""
+  }
+}
